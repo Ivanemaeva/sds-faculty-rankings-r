@@ -28,3 +28,6 @@ report/
 ## Tech stack
 
 R — packages: `pmr`, `PlackettLuce`, `prefmod`, `qvcalc`, `smacof`, `readxl`
+
+## Team Mates
+Fiza Naeem, Ankit, Ivane Maeva
